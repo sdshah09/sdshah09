@@ -244,7 +244,7 @@ CHAKRA DISTRIBUTION   42 repositories, by primary language
 <br><br>
 
 <!-- quote:start -->
-<sub><i>&ldquo;People's lives don't end when they die. It ends when they lose faith.&rdquo;</i><br><br>&mdash; Itachi Uchiha</sub>
+<sub><i>&ldquo;The next generation will always surpass the previous one.<br>It's one of the never-ending cycles in life.&rdquo;</i><br><br>&mdash; Hiruzen Sarutobi</sub>
 <!-- quote:end -->
 
 <br>
